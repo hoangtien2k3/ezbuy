@@ -21,7 +21,7 @@ services:
       - ezbuy-network
 
   keycloak:
-    image: keycloak/keycloak:25.0.2
+    image: keycloak/keycloak:25.0.6
     container_name: keycloak
     command: start-dev
     restart: unless-stopped
