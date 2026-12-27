@@ -137,7 +137,7 @@ services:
       - ezbuy-network
 
   portainer:
-    image: portainer/portainer-ce:2.27.1
+    image: portainer/portainer-ce:2.45.6
     container_name: portainer
     restart: unless-stopped
     ports:
